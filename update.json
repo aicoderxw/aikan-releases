@@ -1,0 +1,14 @@
+{
+  "versionCode": 7,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/aicoderxw/aikan-releases/releases/latest/download/aicoderx-video-parse.apk",
+  "apkUrls": [
+    "https://cdn.jsdelivr.net/gh/aicoderxw/aikan-releases@main/aicoderx-video-parse.apk",
+    "https://raw.githubusercontent.com/aicoderxw/aikan-releases/main/aicoderx-video-parse.apk",
+    "https://github.com/aicoderxw/aikan-releases/releases/latest/download/aicoderx-video-parse.apk"
+  ],
+  "apkFile": "aicoderx-video-parse.apk",
+  "sha256": "5a29e67a9568b9a3cf514773c90b0f60306b16620968ee26f8396bc817490fb0",
+  "size": 82792,
+  "notes": "修复启动闪退；更新源改为 GitHub，无需服务器；更名为艾看"
+}
